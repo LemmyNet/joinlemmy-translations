@@ -90,7 +90,7 @@
     "add_weblate": "می‌توانید ترجمه‌ها را از طریق <1>Weblate</1> ما اضافه کنید.",
     "recommended_instances": "پیشنهادی",
     "popular_instances": "محبوب",
-    "per_month": "{{formattedCount}} در ماه",
+    "per_month": "{{formattedCount}} کاربر فعال در ماه",
     "supporters": "{{formattedCount}} حامی مالی",
     "percent_funded": "{{formattedCount}}٪ تأمین مالی شده",
     "based_on_salary": "بر اساس میانهٔ حقوق توسعه‌دهندگان نرم‌افزار اروپایی، معادل €{{formattedCount}}",
